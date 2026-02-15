@@ -1,0 +1,101 @@
+<!doctype html>
+<html>
+  <head>
+    <style>
+      body {
+        font-family: sans-serif;
+        background: #1e1e1e;
+        color: #e0e0e0;
+        width: 300px;
+        padding: 15px;
+        margin: 0;
+      }
+      h3 {
+        margin-top: 0;
+        color: #007acc;
+      }
+      .input-group {
+        margin-bottom: 10px;
+      }
+      label {
+        display: block;
+        font-size: 12px;
+        margin-bottom: 4px;
+        color: #aaa;
+      }
+      input,
+      textarea {
+        width: 100%;
+        background: #2d2d2d;
+        border: 1px solid #444;
+        color: #fff;
+        padding: 8px;
+        border-radius: 4px;
+        box-sizing: border-box;
+      }
+      button {
+        width: 100%;
+        background: #007acc;
+        color: white;
+        border: none;
+        padding: 10px;
+        border-radius: 4px;
+        cursor: pointer;
+        font-weight: bold;
+      }
+      button:hover {
+        background: #005fa3;
+      }
+      hr {
+        border: 0;
+        border-top: 1px solid #444;
+        margin: 15px 0;
+      }
+      .command-list {
+        max-height: 200px;
+        overflow-y: auto;
+      }
+      .command-item {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        background: #252526;
+        padding: 8px;
+        margin-bottom: 5px;
+        border-radius: 4px;
+        font-size: 13px;
+      }
+      .delete-btn {
+        color: #ff5f56;
+        cursor: pointer;
+        font-weight: bold;
+        padding: 0 5px;
+      }
+    </style>
+  </head>
+  <body>
+    <h3>Slash Manager</h3>
+
+    <div class="input-group">
+      <label>Command (Title)</label>
+      <input type="text" id="cmd-title" placeholder="e.g. greeting" />
+    </div>
+
+    <div class="input-group">
+      <label>Content (Snippet)</label>
+      <textarea
+        id="cmd-content"
+        rows="3"
+        placeholder="e.g. Hello, how can I help?"
+      ></textarea>
+    </div>
+
+    <button id="add-btn">Add Command</button>
+
+    <hr />
+
+    <div class="command-list" id="command-list"></div>
+
+    <script src="popup.js"></script>
+  </body>
+</html>
